@@ -1,0 +1,1 @@
+首先, 先到 http://python.org 下載 Windows 版本 Python.
